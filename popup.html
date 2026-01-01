@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkedIn Human Connect</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>LinkedIn Human Connect</h1>
+      <p class="subtitle">Human-like connection automation</p>
+    </header>
+
+    <div class="status-section">
+      <div class="status-indicator" id="statusIndicator"></div>
+      <span class="status-text" id="statusText">Idle</span>
+    </div>
+
+    <div class="settings-section">
+      <div class="setting-group">
+        <label for="maxConnections">Max Connections per Run:</label>
+        <input type="number" id="maxConnections" min="1" max="50" value="8">
+      </div>
+
+      <div class="setting-group">
+        <label for="minDelay">Min Delay (seconds):</label>
+        <input type="number" id="minDelay" min="1" max="30" value="6">
+      </div>
+
+      <div class="setting-group">
+        <label for="maxDelay">Max Delay (seconds):</label>
+        <input type="number" id="maxDelay" min="1" max="60" value="14">
+      </div>
+    </div>
+
+    <div class="stats-section">
+      <div class="stat">
+        <span class="stat-label">Connected:</span>
+        <span class="stat-value" id="connectedCount">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Remaining:</span>
+        <span class="stat-value" id="remainingCount">-</span>
+      </div>
+    </div>
+
+    <div class="actions-section">
+      <button id="startBtn" class="btn btn-primary">▶️ Start</button>
+      <button id="stopBtn" class="btn btn-secondary" disabled>⏹ Stop</button>
+    </div>
+
+    <div class="info-section">
+      <p class="info-text">
+        Make sure you're on a LinkedIn people search or recommendations page.
+        <br>
+        Keep DevTools Network tab open to monitor activity.
+      </p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
